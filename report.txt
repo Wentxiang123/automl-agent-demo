@@ -1,0 +1,8 @@
+AI Agent Model Report
+====================
+
+Logistic Regression : 0.9561
+Random Forest : 0.9649
+Neural Network : 0.9561
+
+Best Model: Random Forest
